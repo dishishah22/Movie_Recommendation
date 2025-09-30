@@ -1,4 +1,4 @@
-# Movie Recommendation System 🚀
+# Movie Recommendation System 
 
 A machine learning-based movie recommendation system built in Python. This project implements both **Content-Based** and **Collaborative Filtering** techniques to provide personalized movie suggestions through an interactive command-line interface (CLI).
 
